@@ -1,1 +1,0 @@
-![](https://app.quickdatabasediagrams.com/#/d/gek746)
