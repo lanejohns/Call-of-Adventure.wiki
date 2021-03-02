@@ -1,1 +1,1 @@
-![Database schema](https://app.quickdatabasediagrams.com/#/d/gek746)
+! [Database Schema]https://app.quickdatabasediagrams.com/#/d/gek746
